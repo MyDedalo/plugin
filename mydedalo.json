@@ -1,0 +1,12 @@
+{
+  "kind": "plugin",
+  "name": "example-share",
+  "title": "Example share",
+  "description": "A draft that shows the frame: it would send one task to another service when you press a button.",
+  "version": "0.1.0",
+  "author": "Your name",
+  "tags": ["tasks"],
+  "licence": "MIT",
+  "min_app": "0.1.0",
+  "main": "src"
+}

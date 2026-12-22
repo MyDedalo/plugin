@@ -1,0 +1,13 @@
+{
+  "draft": 1,
+  "access": {"task": "read"},
+  "sends_to": [
+    {
+      "name": "lists",
+      "title": "Example Lists",
+      "address": "https://api.example.com/v1/",
+      "sign_in": {"kind": "key", "title": "Your key from Example Lists", "header": "Authorization", "before": "Bearer "},
+      "why": "Puts the task you choose on your list there"
+    }
+  ]
+}
